@@ -59,7 +59,7 @@
 |---|---|
 | 🌐 **Website** | [www.greentracesoftware.com](https://www.greentracesoftware.com) |
 | 📧 **Email** | [info@greentracesoftware.com](mailto:info@greentracesoftware.com) |
-| 📞 **Phone** | [+91 8750434319](tel:+918750434319) |
+| 📞 **Phone** | [+91 9266535711](tel:+919266535711) |
 | 🏢 **Head Office** | 351, Aggarwal Plaza, Mayur Vihar Phase-3, New Delhi – 110096, India |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CAF50,100:1E7B1E&height=100&section=footer" width="100%" alt=""/>
